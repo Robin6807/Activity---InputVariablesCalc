@@ -40,15 +40,23 @@ public class Activity_CalculatingGrades {
 		int toalhwgrade = (homework1 + homework2 + homework3 +homework4);
 		double totalquizgrade = (quiz1 + quiz2);
 		
-		int averagehw = (totalhwgrade / 4);
+		double averagehwgrade = (toalhwgrade/4);
+		double averagequizgrade = (totalquizgrade/2);
 		
+		double weightedhw = ((averagehwgrade/100)*0.35);
+		double weightedquiz = ((averagequizgrade/100)*0.15);
+		double weightedexam = ((finalexam/100)*0.50);
 		
+		double overallgrade = ((weightedhw + weightedquiz + weightedexam)*100);
+		int intoverallgrade = (int) overallgrade;
 		
 		System.out.println("Course name: " + coursename);
 		System.out.println("Time spent on " + coursename + " in a week: " + hours + "hr" + minutes + "min");
+		System.out.println("Average homework grade: " + averagehwgrade);
+		System.out.println("Average quiz grade: " + averagequizgrade);
+		System.out.println("Final exam grade: " + finalexam);
+		System.out.println("Final overall grade: " + intoverallgrade);
 		
-		
-
 	}
 
 }
